@@ -1,0 +1,16 @@
+// * Summary *
+
+BenchmarkDotNet v0.15.6, Windows 11 (10.0.26200.6899) (Hyper-V)
+AMD EPYC 7763 2.44GHz, 1 CPU, 16 logical and 8 physical cores
+.NET SDK 10.0.100-rc.2.25502.107
+  [Host]     : .NET 8.0.21 (8.0.21, 8.0.2125.47513), X64 RyuJIT x86-64-v3
+  DefaultJob : .NET 8.0.21 (8.0.21, 8.0.2125.47513), X64 RyuJIT x86-64-v3
+
+
+| Method                      | Mean       | Error    | StdDev   | Gen0   | Allocated |
+|---------------------------- |-----------:|---------:|---------:|-------:|----------:|
+| DeserializeLiteralEnums     |   554.7 ns |  3.46 ns |  2.89 ns | 0.0114 |     200 B |
+| DeserializeSmartEnum        |   596.3 ns |  2.38 ns |  2.22 ns | 0.0114 |     200 B |
+| DeserializeCustomStringEnum | 1,120.8 ns | 21.10 ns | 20.72 ns | 0.0458 |     776 B |
+| DeserializeEnumRecord       |   572.1 ns |  1.88 ns |  1.75 ns | 0.0143 |     248 B |
+| DeserializeClassicEnum      |   658.4 ns |  4.39 ns |  3.90 ns | 0.0067 |     120 B |

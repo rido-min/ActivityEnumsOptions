@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ActivityEnumBenchmark/ActivityEnumBenchmark.csproj" />
+  <Project Path="ActivityEnumsOptions/ActivityEnumsOptions.csproj" />
+</Solution>
